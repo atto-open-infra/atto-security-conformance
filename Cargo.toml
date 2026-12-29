@@ -1,0 +1,15 @@
+[package]
+name = "atto-security-conformance"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+
+
+atto-tenant-policy = {path="../atto-tenant-policy.rs"}
+atto-tenant-broker = {path="../atto-tenant-broker.rs"}
+atto-hardware-security = {path="../atto-hardware-security.rs"}
+atto-secret-broker = {path="../atto-secret-broker.rs"}
+atto-tenant-worker = {path="../atto-tenant-worker.rs"}
+ring = "0.17"
